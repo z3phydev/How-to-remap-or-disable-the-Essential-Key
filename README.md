@@ -62,6 +62,18 @@ adb shell pm disable-user --user 0 com.nothing.ntessentialrecorder
 
 4. Hit enter and you should se an output thta says "Package com.nothing.ntessentialrecorder new state: disabled-user"
 
+**Important**
+
+For NOS 5.0 there are two more packages, com.nothing.essentialapps and com.nothing.essentialintelligence. 
+Disable both by running.
+```bash
+adb shell pm disable-user --user 0 com.nothing.essentialapps
+```
+and
+```bash
+adb shell pm disable-user --user 0 com.nothing.essentialintelligence
+```
+
 ## If you don't want to use it at all Well done! you have successfully disabled The Essential Key
 
 ## If you would like to remap it to a different funtion continue to Step 5
